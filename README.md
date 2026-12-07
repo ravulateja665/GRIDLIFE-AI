@@ -61,49 +61,7 @@ LIFEGRID AI/
 
 *Note: The structure represents the planned application files. Adjust it to match your actual project folder.*
 
-## 6. Installation and Setup
-
-### Step 1: Install Python
-
-Install Python and verify the installation:
-
-```bash
-python --version
-```
-
-### Step 2: Open Project Folder
-
-```bash
-cd "C:\Users\TEJA\OneDrive\Desktop\LIFEGRID AI\AI_PERSON_IDENTIFICATION"
-```
-
-### Step 3: Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Step 4: Activate Virtual Environment
-
-```bash
-venv\Scripts\activate
-```
-
-### Step 5: Install Required Libraries
-
-```bash
-python -m pip install streamlit opencv-python numpy pillow
-```
-
-### Step 6: Run the Application
-
-```bash
-python -m streamlit run app.py
-```
-
-The application will open in your web browser.
-
-## 7. Application Modules
+## 6. Application Modules
 
 - Registration Module
 - Face Detection Module
@@ -113,7 +71,7 @@ The application will open in your web browser.
 - CSV Export Module
 - Profile Update Module
 
-## 8. Applications
+## .7 Applications
 
 - Smart identity management.
 - Institutional user management.
@@ -121,7 +79,7 @@ The application will open in your web browser.
 - Organization-level profile management.
 - Computer vision-based identification applications.
 
-## 9. Future Enhancements
+## 8. Future Enhancements
 
 - Improve face recognition accuracy.
 - Add real-time webcam identification.
@@ -130,17 +88,17 @@ The application will open in your web browser.
 - Improve database security.
 - Develop cloud-based deployment.
 
-## 10. Project Status
+## 9. Project Status
 
 **Development Status:** In Progress
 
 The core application features have been developed, and additional improvements to AI-based identification and system functionality are planned.
 
-## 11. Privacy and Security
+## 10. Privacy and Security
 
 The application should process facial images only with appropriate user consent. Access to personal information and facial data should be restricted to authorized users.
 
-## 12. Conclusion
+## 11. Conclusion
 
 LIFEGRID AI combines Artificial Intelligence, Computer Vision, and web application technologies to create an intelligent person identification and profile management platform. It aims to provide an efficient and user-friendly solution for managing registered individuals.
 
